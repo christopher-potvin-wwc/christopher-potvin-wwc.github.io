@@ -31,15 +31,27 @@
     transform:translateX(-50%);
 }
 
-/*Styles the buttons that correspond with Peal volumes, done in a way that makes it so the button stays in the same place on the rack no matter the width of the screen*/
+/*Styles the buttons that correspond with Peal volumes*/
 .img-button {
   background: none;    
   border: none;
   padding: 0;         
   cursor: pointer;
+}
+
+/*Places the button for peal34 in a way that makes it so the button stays in the same place on the rack no matter the width of the screen*/
+#peal34{
   position:absolute;
   z-index: 2; 
   top:77%;
+  left:68%;
+}
+
+/*Places the button for peal30 in a way that makes it so the button stays in the same place on the rack no matter the width of the screen*/
+#peal30{
+  position:absolute;
+  z-index: 2; 
+  top:52%;
   left:68%;
 }
 
