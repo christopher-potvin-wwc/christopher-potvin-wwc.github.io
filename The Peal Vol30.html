@@ -9,6 +9,85 @@
 </head>
 
 <body>
+  <!--This sets up the look of and the action of the button that opens the sidebar-->
+    <div class="peal-container peal-teal">
+    <h1><button class="peal-button peal-open-button" onclick="peal_open()">☰</button></h1>
+    </div>
+
+  <!--This div contains the hrefs for each of the options in the sidebar, including what is used to navigate back to the homepage-->
+    <div class="sidebar bar-block border-right" style="display:none" id="Vol30-sidebar">
+      <button onclick="peal_close()" class="sidebar-link large">Close X</button>
+        <a href="index.html" id="back-to-homepage">Back to Homepage</a>
+        <br>
+        <br>
+        <h2>Contents</h2>
+          <a href="#Editors_Note" class="title-link button-link">Editor's Note</a> <br>
+
+          <a href="#Sweet_Song" class="title-link button-link">Sweet Song of Her Life</a> <br>
+          
+          <a href="#Apt_A" class="title-link button-link">Apt A, Nashville</a> <br>
+          
+          <a href="#Lessons" class="title-link button-link">Lessons From My Mother</a> <br>
+          
+          <a href="#Haiku" class="title-link button-link">haiku about a song</a> <br>
+          
+          <a href="#Forest" class="title-link button-link">The Forest of the Mind</a> <br>
+          
+          <a href="#Robins" class="title-link button-link">Spring Robins</a> <br>
+          
+          <a href="#Starting" class="title-link button-link">I'm Starting to Think</a> <br>
+          
+          <a href="#Serotonin" class="title-link button-link">Serotonin</a> <br>
+          
+          <a href="#Venus" class="title-link button-link">Songs for Venus</a> <br>
+          
+          <a href="#Rage" class="title-link button-link">Rage and the Better Man</a> <br>
+          
+          <a href="#Purgatory" class="title-link button-link">Stairway to Purgatory</a> <br>
+          
+          <a href="#Racial-Ads" class="title-link button-link">Racial Ads and Disads</a> <br>
+          
+          <a href="#Exhibit" class="title-link button-link">Art Exhibit</a> <br>
+          
+          <a href="#Ann" class="title-link button-link">Ann</a> <br>
+          
+          <a href="#Stewardship" class="title-link button-link">Stewardship</a> <br>
+          
+          <a href="#Bridge" class="title-link button-link">The Walking Bridge</a> <br>
+          
+          <a href="#Heidi" class="title-link button-link">Ode to Heidi</a> <br>
+          
+          <a href="#Oscillating" class="title-link button-link">Self Oscillating</a> <br>
+          
+          <a href="#Bend" class="title-link button-link">round the bend</a> <br>
+          
+          <a href="#Bootstraps" class="title-link button-link">Bootstraps</a> <br>
+          
+          <a href="#Wave" class="title-link button-link">Second Wave</a> <br>
+          
+          <a href="#Wholeness" class="title-link button-link">Wholeness</a> <br>
+          
+          <a href="#Reason" class="title-link button-link">Everything Happens for a Reason</a> <br>
+          
+          <a href="#Untitled_1" class="title-link button-link">Untitled</a> <br>
+          
+          <a href="#Marble" class="title-link button-link">Marble</a> <br>
+          
+          <a href="#Seasonal" class="title-link button-link">Seasonal Depression</a> <br>
+          
+          <a href="#Right" class="title-link button-link">There is No Right Way</a> <br>
+          
+          <a href="#Blueberries" class="title-link button-link">Wild Blueberries</a> <br>
+          
+          <a href="#Untitled_2" class="title-link button-link">Untitled</a> <br>
+          
+          <a href="#First" class="title-link button-link">the first poem</a> <br>
+          
+          <a href="#Biographies" class="title-link button-link biographies">Contributor Biographies</a> <br>
+    </div>
+
+
+    <!--This is the cover and info on the first page of the magazine-->
   <header class="front_page_info">
     <img src="https://live.staticflickr.com/65535/55628962579_dba387228e_z.jpg" alt="Picture of the front cover of the Peal Spring 2021 edition" width="500">
     <h1>The Peal</h1>
@@ -17,10 +96,12 @@
       <p>Spring 2021</p>
       <p>Warren Wilson College</p>
     </section>
-
-    <hr>
   </header>
 
+  <!--Added seperating lines between each story and/or general section in order to make sure there is a clean end point before the next section starts-->
+    <hr>
+
+  <!--Div that contains all of the peal, and starting section giving credit to those who worked on the magazine-->
   <div class="peal-container">
     <section class="contributors_page">
       <table>
@@ -70,6 +151,7 @@
 
     <hr>
 
+    <!--Table of contents with two columns, one for titles and one for authors (if applicable), each title has <a href> so that people can click straight to that story-->
     <section class="table-of-contents">
       <table>
         <caption>Contents</caption>
@@ -243,23 +325,27 @@
         </tbody>
       </table>
 
+      <!--A note from the devs because I wanted to make sure people knew why there was such a big change from the physical magazine to the digital one-->
       <p class="dev_note">* Hello from the Dev. Team! <br>
         We wanted to quickly pop in and mention that the original printed version of the magazine had a different table of contents layout (which listed works off of type of work/genre). However, for the sake of user friendly design we have elected to change the format (so that works are listed in the order they appear in the magazine). We hope that this change helps make the magazine more easily navigable for those reading the digital magazine.</p>
     </section>
 
     <hr>
 
+    <!--Section for the Letter from the Editors, for each of the written sections (like the letter from the editors and works of writing) there is an <h2 class="title"> for the title, a <p class="author"> for the author name, and then <p> for the actual writing. Classes for title and author are for later styling in CSS-->
     <section id="Editors_Note">
       <h2 class="title">Editor's Note</h2>
       <p>Peal Magazine has been a cornerstone of the Warren Wilson community since its inception in 2005. The publication was originally spearheaded by the Creative Writing Department, but was turned over to the Writing Studio in 2014.</p>
       <p>Over the last seven years, the Writing Studio has had the honor and privilege of publishing student and faculty poetry, prose, and artwork. However, this will be the Writing Studio’s last edition of Peal magazine. Although The Writing Studio will always continue to encourage writers to inspire others in the power of their words, we will no longer be publishing Peal Magazine. But don’t be disappointed yet! There will still be a publication.</p>
       <p>Peal Magazine will be reverted back to the Creative Writing Department in a four credit, publications class next Spring. This course will be open to all students interested in design, copy editing, and publication.</p>
       <p>Finally, we would like to thank everyone who has made the magazine possible, including the College Press, the Creative Writing Department (with a special thanks to Rachel Haley Himmelheber, Tessa Fontaine, and Gary Hawkins), as well as our wonderful writers. Thank you for entrusting us with your work,</p>
+      <!--Special class for ending signature since they stylized with a different font from everything else-->
       <p class="signature">The Writing Studio</p>
     </section>
     
     <hr>
 
+    <!--For poems that only one stanza there is only one <p> with <br> to format the lines-->
     <section id="Sweet_Song">
       <h2 class="title">Sweet Song of Her Life</h2>
       <p class="author">Ruby Karyo</p>
@@ -291,6 +377,7 @@
 
     <hr>
 
+    <!--For poems with multiple stanzas, I used a new <p> for every stanza and then had <br> to format the lines, this poem has an additional class of "centered_poem" so that I can use CSS to center it later-->
     <section id="Apt_A">
       <h2 class="title">Apt A, Nashville</h2>
       <p class="author">Heather Davis</p>
@@ -341,8 +428,9 @@
 
     <hr>
 
+    <!--Whether or not I styled an indent into the <p> of each story was determined by how it was formatted in the physical magazine, for ones (like this one) that do I made a class for the indent and used CSS to format the indent into the beginning of each <p>-->
     <section id="Lessons">
-      <h2 class="title">Lesson From My Mother</h2>
+      <h2 class="title">Lessons From My Mother</h2>
       <p class="Ella Syverson"></p>
       <p class="indent">The wind off the Lake is cold and sharp, the kind of wind that chills your lungs as you breathe it in and makes you feel distinctly alive. I’m standing on the shores of Lake Superior, greeting her again after four months away at my first semester of college. I’ve missed this Lake. Her wild beauty was replaced with North Carolina mountains and a college campus brimming with life and energy and people to fill my time and drag me from the stillness of quarantine. I try not to think about those people or those mountains now, but it’s difficult not to when there’s almost nothing left here to hold my attention and fill my time (and my heart) in the same way. I am back now, where I was four months ago, grasping to any ripple or change in the wind that breaks monotony. I am hoping, desperately, with this visit to Mama Superior, to find some joy or solace to carry me through the next few weeks. The Lake is dark today. A dull, deep blue tinged with grey. The wind has spun her waves into whitecaps and they wash over almost the entire thin strip of beach, washing away the broken glass and bits of driftwood that litter the shore.</p>
 
@@ -362,6 +450,7 @@
 
     <hr>
 
+    <!--Because of the style in the physical magazine, each line has been styled as its own <p>-->
     <section id="Haiku">
       <h2 class="title">Haiku About A Song</h2>
       <p class="author">Ursa Woodring</p>
@@ -372,6 +461,7 @@
 
     <hr>
 
+    <!--Starts as a normal short story, however part of the way through the text dims to show a change in setting. To do this digitally, I have added a "dim_text" class to be used later with CSS-->
     <section id="Forest">
       <h2 class="title">The Forest of the Mind</h2>
       <p class="author">Denia Carlton</p>
@@ -478,6 +568,7 @@
 
     <hr>
 
+    <!--This work is a drawing, so it had no written part. For works that are either just a photo or art piece, they have a seperate structure where the work is first, then the title, and final the artist's name-->
     <section id="Robins">
       <img src="https://live.staticflickr.com/65535/55628962619_77c1c41c93_w.jpg" alt="drawing of robins in a tree, by a birdsnest, surrounded by butterflies">
       <h2 class="title">Spring Robins</h2>
@@ -486,6 +577,7 @@
 
     <hr>
 
+    <!--Same deal as #Sweet_Song, one stanza so one <p> with <br> to start new lines-->
     <section id="Starting">
       <h2 class="title">I'm Starting to Think</h2>
       <p class="author">Ruby Karyo</p>
@@ -536,6 +628,7 @@
 
     <hr>
 
+    <!--Same deal as #Apt_A, multiple stanzas each with their own <p>-->
     <section id="Serotonin">
       <h2 class="title">Serotonin</h2>
       <p class="author">Serena Fick</p>
@@ -577,6 +670,7 @@
 
     <hr>
 
+    <!--Same as above poem, multiple stanzas with a <p> for each one-->
     <section id="Venus">
       <h2 class="title">Song for Venus</h2>
       <p class="author">Hannah Poe</p>
@@ -665,6 +759,7 @@
 
     <hr>
 
+    <!--Another multi-stanza peom, each stanza is it's own <p>-->
     <section id="Rage">
       <h2 class="title">Rage and the Better Man</h2>
       <p class="author">Daniel Acocella</p>
@@ -693,7 +788,7 @@
       In the cacophony of silence, I tore into him <br>
       I wanted not muscle, sinew, nor bone  </p>
 
-      <p>Blood  </p>
+      <p>Blood </p>
 
       <p>As he came apart in my delicate hands, his grin remained <br>
       I found no cessation of thirst in his womb <br>
@@ -724,6 +819,7 @@
 
     <hr>
 
+    <!--A photograph featured without any text, structured the same as #Robins was-->
     <section id="Purgatory">
       <img src="https://live.staticflickr.com/65535/55628757481_e16b904ba9.jpg" alt="A black and white picture of a wooden stairway surrounded by vines and greenery">
       <h2 class="title">Stairway to Purgatory</h2>
@@ -732,6 +828,7 @@
 
     <hr>
 
+    <!--Structured similarly to #Lessons where it is a short story with indented <p> meaning there is an "indent" class to be styled in CSS-->
     <section id="Racial-Ads">
       <h2 class="title">Racial Ads and Disads</h2>
       <p class="author">Carlos Wyrick</p>
@@ -930,6 +1027,7 @@
 
     <hr>
 
+    <!--Another single stanza poem, same styling as others-->
     <section id="Exhibit">
       <h2 class="title">Art Exhibit</h2>
       <p class="author">Serena Fick</p>
@@ -944,6 +1042,7 @@
 
     <hr>
 
+    <!--Like above styled the same as every single stanza poem-->
     <section id="Ann">
       <h2 class="title">Ann</h2>
       <p class="author">Thalia Garoufalidis</p>
@@ -961,6 +1060,7 @@
 
     <hr>
 
+    <!--Styled like the other multiple stanza poems-->
     <section id="Stewardship">
       <h2 class="title">Stewardship</h2>
       <p class="author">Stella Banowetz</p>
@@ -988,6 +1088,7 @@
 
     <hr>
 
+    <!--Styled the same of the above poem-->
     <section id="Bridge">
       <h2 class="title">The Walking Bridge</h2>
       <p class="author">Jess Williams</p>
@@ -1032,6 +1133,7 @@
     
     <hr>
 
+    <!--Styled the same as indented short stories-->
     <section id="Heidi">
       <h2 class="title">Ode to Heidi</h2>
       <p class="author">Jordan Goodyear</p>
@@ -1059,7 +1161,7 @@
     
     <hr>
 
-<!--NOTE TO SELF: Fix paragraph spacing-->    
+<!--Because of the unique structure, every line has its own <p> and every other line is indented, the poem is also centered on page leading to two classes "centered_poem" and "indent"-->    
     <section id="Oscillating">
       <h2 class="title">Self Oscillating</h2>
       <p class="author">Ephraim Grey</p>
@@ -1085,6 +1187,7 @@
     
     <hr>
 
+    <!--Styled the same as the other art pieces and photos-->
     <section id="Bend">
       <img src="https://live.staticflickr.com/65535/55629172995_8eb93c44cf_w.jpg" alt="A picture of a pathway that curves and becomes out of site, both sides having tall brick walls">
       <h2 class="title">Round the Bend</h2>
@@ -1093,6 +1196,7 @@
     
     <hr>
 
+    <!--This is mostly styled the same as the other short stories, however it was both italics and bolded sections (which I added classes for in order to style in CSS) and has several sections that are in their own block. I used a class "padded" to allow me to use CSS to add the right formatting-->
     <section id="Bootstraps">
       <h2 class="title">Bootstraps</h2>
       <p class="author">Jess Williams</p>
@@ -1116,6 +1220,7 @@
     
     <hr>
 
+    <!--Styled the same as the rest of the multiple stanza poems-->
     <section id="Wave">
       <h2 class="title">Second Wave</h2>
       <p class="author">Belinda Lewis</p>
@@ -1126,6 +1231,7 @@
         while his will hunker down <br>
         with no salvation in sight, <br>
         bracing themselves for the impending tsunami. </p>
+
         <p>"Our people are Guinea pigs" — <br>
         a country where they go <br>
         to see if the vaccine is safe, <br>
@@ -1133,6 +1239,7 @@
         to see if it is effective. <br>
         "They stop coming our way. <br>
         So we keep dying." </p>
+
         <p>This is our privilege — <br>
         a lifeboat in a syringe <br>
         while praying that my friend <br>
@@ -1141,6 +1248,7 @@
     
     <hr>
 
+    <!--Styled like the other multiple stanza poems, with the addition of a couple italics. For ones where it was the whole <p> I just added the "italic" class. For single lines I used <span> to contain the line that needed the "italic" class-->
     <section id="Wholeness">
       <h2 class="title">Wholeness</h2>
       <p class="author">Heather Davis</p>
@@ -1183,6 +1291,7 @@
     
     <hr>
 
+    <!--Styled the same as indented short stories, also has some italics where I used <span to contain the words where the "italic" class was needed>-->
     <section id="Reason">
       <h2 class="title">Everything Happens for a Reason</h2>
       <p class="author">Belinda Lewis</p>
@@ -1228,6 +1337,7 @@
     
     <hr>
 
+    <!--Styled the same as the other photos/art pieces-->
     <section id="Untitled_1">
       <img src="https://live.staticflickr.com/65535/55628962539_829e0c00ce.jpg" alt="A picture of an alley with graffiti on the walls">
       <h2 class="title">Untitled</h2>
@@ -1236,6 +1346,7 @@
     
     <hr>
 
+    <!--Styled the same as indented short stories, also has some italics where I used <span to contain the words where the "italic" class was needed>-->
     <section id="Marble">
       <h2 class="title">Marble</h2>
       <p class="author">Thalia Garoufalidis</p>
@@ -1253,7 +1364,8 @@
 
     <hr>
 
-    <!--NOTE TO SELF: fix so that small sreens still have legible section_breaks-->
+    <!--NOTE TO SELF: fix so that small sreens/phones still have legible section_breaks-->
+    <!--Styled like the other multi-stanza poems, is centered using "centered_poem", and has section breaks between the stanzas so I added a "section_break" class in order to style it in CSS-->
     <section id="Seasonal">
       <h2 class="title">Seasonal Depression</h2>
       <p class="author">Rain Larson</p>
@@ -1274,6 +1386,7 @@
 
     <hr>
 
+    <!--Styled the same as the other single stanza poems-->
     <section id="Right">
       <h2 class="title">There is No Right Way</h2>
       <p class="author">Serena Fick</p>
@@ -1295,6 +1408,7 @@
 
     <hr>
 
+    <!--Styled the same as the other multi-stanza poems-->
     <section id="Blueberries">
       <h2 class="title">Wild Blueberries</h2>
       <p class="author">Ella Syverson</p>
@@ -1374,6 +1488,7 @@
 
     <hr>
 
+    <!--Styled the same as the other photos/artwork-->
     <section id="Untitled_2">
       <img src="https://live.staticflickr.com/65535/55628891603_8e8ff29b89.jpg" alt="Black and white photo of a window looking through and onto roofs">
       <h2 class="title">Untitled</h2>
@@ -1382,6 +1497,7 @@
 
     <hr>
 
+    <!--Is Styled the same as the other multi-stanza poems, with the addition of the class "right_poem" for stanzas that are aligned to the right of page-->
     <section id="First">
       <h2 class="title">The First Poem</h2>
       <p class="author">Carolyn Carpenter</p>
@@ -1433,6 +1549,7 @@
 
     <hr>
 
+    <!--Contributor biographies where each author's name uses <h3> and their bio is <p>-->
     <section id="Biographies">
       <h2 class="title">Contributor Biographies</h2>
       <h3>Daniel Acocella </h3>
@@ -1497,13 +1614,27 @@
 
     <hr>
 
+    <!--Section for Peal copyright and a short desciption about what the Peal is-->
     <section>
       <p>Peal is a student-run literary magazine published biannually and funded by Warren  Wilson College. Peal accepts submissions of original poetry, fiction, drama, creative  non-fiction, and visual art from students, staff, and faculty. Guidelines for submissions  can be found on the web at http://www.warren-wilson.edu/academics/writing-studio/ peal, or on Submittable at https://peal.submittable.com/submit. Send questions,  comments, and concerns to peal@warren-wilson.edu. We read all submissions  anonymously, choosing the best work without knowledge of authorship. </p>
       <p>The Peal Crew aims to enrich the creative community at Warren Wilson College  by providing opportunities for publication and performance.  </p>
       <p>COPYRIGHT © 2021 Peal <br>
       Upon publication, the rights return to the authors</p>
     </section>
+    
+    <!--Javascript that allows for the buttons for the sidebar to work-->
+    <script>
+        const sideBar = document.getElementById("Vol30-sidebar");
 
+        function peal_open() {
+        sideBar.style.display = "block";
+        }
+        function peal_close() {
+        sideBar.style.display = "none";
+        }
+    </script>
+
+    <!--Back cover image-->
     <section>
       <img src="https://live.staticflickr.com/65535/55627756507_fc6d58a0cc_z.jpg" alt="Just purple, a blank bookend">
     </section>
